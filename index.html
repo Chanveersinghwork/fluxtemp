@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FluxTemp — Disposable Mail (MVP)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="container">
+    <header class="header">
+      <h1>FluxTemp</h1>
+      <p class="tag">Fast, lag-free temporary email — OTP finder, refresh, delete & new random address</p>
+    </header>
+
+    <main class="main">
+      <section class="panel">
+        <div class="email-row">
+          <input id="emailInput" class="email" readonly />
+          <div class="btns">
+            <button id="copyBtn">Copy</button>
+            <button id="newBtn">New</button>
+            <button id="refreshBtn">Refresh</button>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label>Domains:</label>
+          <select id="domainSelect"></select>
+          <label>Expire (mins):</label>
+          <select id="expireSelect">
+            <option value="10">10</option>
+            <option value="60">60</option>
+            <option value="1440">1440</option>
+          </select>
+        </div>
+
+        <div class="inbox">
+          <h2>Inbox</h2>
+          <div id="inboxList" class="list">No messages yet. Click Refresh.</div>
+        </div>
+
+      </section>
+
+      <section class="panel viewer">
+        <div id="messageView" class="msg">Select a message to view</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="left">Built with ❤️ using 1secmail public API</div>
+      <div class="right">Need help? See README</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
